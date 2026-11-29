@@ -67,6 +67,40 @@ console.log(JSON.stringify(checks));
         self.assertEqual(res["win_path_untouched"], "C:\\Users\\demo\\project")
         self.assertEqual(res["identity_check"], "Project Settings")
 
+    def test_win_path_redos_regression(self):
+        script = r"""
+const core = require('./runtime/core');
+const fs = require('fs');
+const zh = JSON.parse(fs.readFileSync('./locales/zh-CN.json', 'utf8'));
+const t = core.createTranslator(zh);
+
+const longStem = 'G:\\' + 'a'.repeat(1400) + '\ntrailing';
+const samples = [
+  'G:\\weituo\\code\\26.2\\Eden Realm\\run\\taskmanager-sessions\n依旧十分卡顿掉帧',
+  'G:\\weituo\\code\\26.2\\Eden Realm\\run\\taskmanager-sessions\n依旧卡顿掉帧,我觉得仍然没有优化到极限!',
+  longStem,
+  'C:\\',
+  'C:\\Users\\demo\\project\\',
+  'C:\\Users\\demo\\project',
+  'D:\\folder\\sub folder\\file.txt'
+];
+
+const started = Date.now();
+const results = samples.map((s) => t.translate(s));
+const elapsedMs = Date.now() - started;
+console.log(JSON.stringify({ elapsedMs, results }));
+"""
+        res = _run_node(script)
+        self.assertLess(res["elapsedMs"], 500)
+        self.assertEqual(
+            res["results"][0],
+            "G:\\weituo\\code\\26.2\\Eden Realm\\run\\taskmanager-sessions\n依旧十分卡顿掉帧",
+        )
+        self.assertEqual(res["results"][3], "C:\\")
+        self.assertEqual(res["results"][4], "C:\\Users\\demo\\project\\")
+        self.assertEqual(res["results"][5], "C:\\Users\\demo\\project")
+        self.assertEqual(res["results"][6], "D:\\folder\\sub folder\\file.txt")
+
     def test_preload_weakmap_live_locale_switch_and_protection(self):
         script = r"""
 const core = require('./runtime/core');

@@ -15,7 +15,7 @@
 
   var MAX_CACHE_ENTRIES = 4096;
   var URL_RE = /^(?:https?:|mailto:|file:|data:|vscode-webview:|about:)\S+$/i;
-  var WIN_PATH_RE = /^[A-Za-z]:\\(?:[^\\/:*?"<>|\r\n]+\\?)*$/;
+  var WIN_PATH_RE = /^[A-Za-z]:\\(?:[^\\/:*?"<>|\r\n]+(?:\\[^\\/:*?"<>|\r\n]+)*\\?)?$/;
   var POSIX_PATH_RE = /^\/(?:Users|home|usr|opt|etc|var|tmp|Applications|Library)\//;
   var PURE_NUM_RE = /^[\d.,:%+\-*/()\[\]\s]+$/;
   var VERSION_RE = /^v?\d+\.\d+(?:\.\d+)*(?:-[\w.]+)?$/i;

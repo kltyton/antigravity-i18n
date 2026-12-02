@@ -4340,7 +4340,22 @@
     "Your Dynatrace environment URL": "URL de votre environnement Dynatrace",
     "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "Votre organisation n'a plus de fonds Antigravity. La génération de prompts est en pause jusqu'à ce que votre administrateur ajoute des fonds.",
     "parent conversation": "conversation parente",
-    "spawned from": "issu de"
+    "spawned from": "issu de",
+    "Copied thread link": "Lien du fil copié",
+    "Copy thread link": "Copier le lien du fil",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Décrivez ce qui doit s'exécuter et quand — l'agent posera d'éventuelles questions de suivi et configurera la planification pour vous.",
+    "Edit in chat": "Modifier dans la discussion",
+    "Higher limits on AI Ultra": "Limites plus élevées avec AI Ultra",
+    "Message": "Message",
+    "Quoted message": "Message cité",
+    "Remove your reaction": "Supprimer votre réaction",
+    "Set up in chat": "Configurer dans la discussion",
+    "Set up or change a remote automation in chat": "Configurer ou modifier une automatisation à distance dans la discussion",
+    "Set up remote automation in chat": "Configurer une automatisation à distance dans la discussion",
+    "Sign-in is currently unavailable.": "La connexion est actuellement indisponible.",
+    "Thread link copied": "Lien du fil copié",
+    "Upgrade for access": "Mettre à niveau pour accéder",
+    "Upgrade to AI Ultra": "Passer à AI Ultra"
   },
   "menu": {
     "About Antigravity": "À propos d'Antigravity",

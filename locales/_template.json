@@ -4340,7 +4340,22 @@
     "Your Dynatrace environment URL": "",
     "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "",
     "parent conversation": "",
-    "spawned from": ""
+    "spawned from": "",
+    "Copied thread link": "",
+    "Copy thread link": "",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "",
+    "Edit in chat": "",
+    "Higher limits on AI Ultra": "",
+    "Message": "",
+    "Quoted message": "",
+    "Remove your reaction": "",
+    "Set up in chat": "",
+    "Set up or change a remote automation in chat": "",
+    "Set up remote automation in chat": "",
+    "Sign-in is currently unavailable.": "",
+    "Thread link copied": "",
+    "Upgrade for access": "",
+    "Upgrade to AI Ultra": ""
   },
   "menu": {
     "About Antigravity": "About Antigravity",

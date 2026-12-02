@@ -4340,7 +4340,22 @@
     "Your Dynatrace environment URL": "您的 Dynatrace 环境 URL",
     "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "您的组织已用尽 Antigravity 额度。在管理员充值前，提示词生成已暂停。",
     "parent conversation": "父对话",
-    "spawned from": "派生自"
+    "spawned from": "派生自",
+    "Copied thread link": "已复制话题链接",
+    "Copy thread link": "复制话题链接",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "描述需要运行的内容及时间 — 智能体将向您确认后续细节并为您配置定时任务。",
+    "Edit in chat": "在对话中编辑",
+    "Higher limits on AI Ultra": "AI Ultra 享有更高限额",
+    "Message": "消息",
+    "Quoted message": "引用的消息",
+    "Remove your reaction": "移除您的表情回应",
+    "Set up in chat": "在对话中设置",
+    "Set up or change a remote automation in chat": "在对话中设置或修改远程自动化任务",
+    "Set up remote automation in chat": "在对话中设置远程自动化任务",
+    "Sign-in is currently unavailable.": "登录功能当前不可用。",
+    "Thread link copied": "话题链接已复制",
+    "Upgrade for access": "升级以获取访问权限",
+    "Upgrade to AI Ultra": "升级至 AI Ultra"
   },
   "menu": {
     "About Antigravity": "关于 Antigravity",

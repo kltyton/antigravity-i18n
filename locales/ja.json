@@ -4340,7 +4340,22 @@
     "Your Dynatrace environment URL": "Dynatrace 環境 URL",
     "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "組織の Antigravity 残高が不足しています。管理者が残高を追加するまでプロンプト生成は一時停止されます。",
     "parent conversation": "親会話",
-    "spawned from": "生成元:"
+    "spawned from": "生成元:",
+    "Copied thread link": "スレッドリンクをコピーしました",
+    "Copy thread link": "スレッドリンクをコピー",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "何を実行するか、いつ実行するかを入力してください — エージェントが追加の質問をして、スケジュールを設定します。",
+    "Edit in chat": "チャットで編集",
+    "Higher limits on AI Ultra": "AI Ultra でさらに高い上限を利用",
+    "Message": "メッセージ",
+    "Quoted message": "引用メッセージ",
+    "Remove your reaction": "リアクションを削除",
+    "Set up in chat": "チャットで設定",
+    "Set up or change a remote automation in chat": "チャットでリモートオートメーションを設定または変更",
+    "Set up remote automation in chat": "チャットでリモートオートメーションを設定",
+    "Sign-in is currently unavailable.": "現在ログインは利用できません。",
+    "Thread link copied": "スレッドリンクをコピーしました",
+    "Upgrade for access": "アップグレードして利用",
+    "Upgrade to AI Ultra": "AI Ultra にアップグレード"
   },
   "menu": {
     "About Antigravity": "Antigravity について",

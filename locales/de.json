@@ -4778,7 +4778,59 @@
     "party popper": "Konfettikanone",
     "thinking face": "Nachdenkliches Gesicht",
     "thumbs down": "Daumen runter",
-    "thumbs up": "Daumen hoch"
+    "thumbs up": "Daumen hoch",
+    "ABFS Workspace (Beta)": "ABFS-Arbeitsbereich (Beta)",
+    "About thinking effort": "Über den Denkaufwand",
+    "Accept an invitation to add the project to your sidebar.": "Nehmen Sie eine Einladung an, um das Projekt zu Ihrer Seitenleiste hinzuzufügen.",
+    "Admin": "Admin",
+    "Banked resets vault": "Tresor für gespeicherte Zurücksetzungen",
+    "Browser is disabled by administrator": "Der Browser wurde vom Administrator deaktiviert",
+    "Browser is working": "Browser arbeitet",
+    "Choose model": "Modell auswählen",
+    "Close project invitations popover": "Popover für Projekteinladungen schließen",
+    "Conversation Link": "Unterhaltungslink",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "Kein Zugriff auf Ihr Mikrofon möglich. Stellen Sie sicher, dass keine andere App es verwendet, und versuchen Sie es erneut.",
+    "Declining…": "Wird abgelehnt…",
+    "Disabled by your organization": "Von Ihrer Organisation deaktiviert",
+    "Extension (Cider, remote agents)": "Erweiterung (Cider, Remote-Agenten)",
+    "Extension (remote agents)": "Erweiterung (Remote-Agenten)",
+    "Extension (remote agents, enterprise)": "Erweiterung (Remote-Agenten, Enterprise)",
+    "Failed to archive project": "Projekt konnte nicht archiviert werden",
+    "Failed to archive workspace": "Arbeitsbereich konnte nicht archiviert werden",
+    "Failed to reorder queued messages": "Warteschlangennachrichten konnten nicht neu sortiert werden",
+    "Installed plugins sync across your desktop and remote sessions.": "Installierte Plugins werden zwischen Desktop- und Remote-Sitzungen synchronisiert.",
+    "Joining…": "Beitritt läuft…",
+    "Line": "Zeile",
+    "Link copied": "Link kopiert",
+    "Local Chrome": "Lokales Chrome",
+    "Move Conversation": "Unterhaltung verschieben",
+    "Mute Tab": "Tab stummschalten",
+    "Mute tab": "Tab stummschalten",
+    "No active browser session": "Keine aktive Browser-Sitzung",
+    "No microphone was found. Connect or enable an audio input device and try again.": "Es wurde kein Mikrofon gefunden. Schließen Sie ein Audioeingabegerät an oder aktivieren Sie es und versuchen Sie es erneut.",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "Gemäß Ihrer Organisationsrichtlinie sind keine Modelle aktiviert. Wenden Sie sich an Ihren Administrator, um Modelle zuzulassen.",
+    "Opens the New Conversation screen for this project": "Öffnet die Ansicht „Neue Unterhaltung“ für dieses Projekt",
+    "Opens the New Conversation screen for this workspace": "Öffnet die Ansicht „Neue Unterhaltung“ für diesen Arbeitsbereich",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "Berechtigung wurde verweigert. Erlauben Sie den Mikrofonzugriff in Ihrem Browser oder den Systemeinstellungen und versuchen Sie es erneut.",
+    "Project archived": "Projekt archiviert",
+    "Remove this conversation from its project?": "Diese Unterhaltung aus dem Projekt entfernen?",
+    "Remove this conversation from its workspace?": "Diese Unterhaltung aus dem Arbeitsbereich entfernen?",
+    "Rewind": "Zurückspulen",
+    "Shared team agent": "Geteilter Team-Agent",
+    "Signed in to Gemini Enterprise": "Bei Gemini Enterprise angemeldet",
+    "Signed in with Google": "Mit Google angemeldet",
+    "Turn": "Zug",
+    "Unable to verify organization policy": "Organisationsrichtlinie konnte nicht überprüft werden",
+    "Unmute Tab": "Tab-Stummschaltung aufheben",
+    "Unmute tab": "Tab-Stummschaltung aufheben",
+    "Voice dictation failed. Please try again.": "Sprachdiktat fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "Watch live": "Live ansehen",
+    "Web (desktop, remote agents, enterprise)": "Web (Desktop, Remote-Agenten, Enterprise)",
+    "Web (desktop, remote agents, enterprise, PWA)": "Web (Desktop, Remote-Agenten, Enterprise, PWA)",
+    "Web (mobile, remote agents, enterprise)": "Web (Mobil, Remote-Agenten, Enterprise)",
+    "Web (mobile, remote agents, enterprise, PWA)": "Web (Mobil, Remote-Agenten, Enterprise, PWA)",
+    "Workspace archived": "Arbeitsbereich archiviert",
+    "You can close this tab and return to your IDE.": "Sie können diesen Tab schließen und zu Ihrer IDE zurückkehren."
   },
   "menu": {
     "About Antigravity": "Über Antigravity",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "$1-Links immer ohne Nachfrage öffnen"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "Umgebung wechseln ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "Workflow-App-Zugriff ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "Workflow-Bestätigung ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "Losgelöst bei $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "Eingeladen von @$1"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "Installationsordner „$1“ wird bereits verwendet"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "Der Ordner „$1“ existiert nicht. Möchten Sie ihn erstellen?"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "Der Ordner „$1“ ist kein gültiger Ordnername."
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "Auf Google nach „$1“ suchen"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "Zurückspulen vor $1"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "Läuft seit $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "Nach $1 gepusht."
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "$1 auf origin veröffentlicht."
     ]
   ],
   "units": {

@@ -4778,7 +4778,59 @@
     "party popper": "cañón de confeti",
     "thinking face": "cara pensativa",
     "thumbs down": "pulgar hacia abajo",
-    "thumbs up": "pulgar hacia arriba"
+    "thumbs up": "pulgar hacia arriba",
+    "ABFS Workspace (Beta)": "Espacio de trabajo ABFS (Beta)",
+    "About thinking effort": "Acerca del esfuerzo de razonamiento",
+    "Accept an invitation to add the project to your sidebar.": "Acepta una invitación para añadir el proyecto a tu barra lateral.",
+    "Admin": "Administrador",
+    "Banked resets vault": "Bóveda de restablecimientos acumulados",
+    "Browser is disabled by administrator": "El administrador ha deshabilitado el navegador",
+    "Browser is working": "El navegador está trabajando",
+    "Choose model": "Elegir modelo",
+    "Close project invitations popover": "Cerrar ventana emergente de invitaciones de proyectos",
+    "Conversation Link": "Enlace de la conversación",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "No se pudo acceder a tu micrófono. Asegúrate de que ninguna otra aplicación lo esté usando e inténtalo de nuevo.",
+    "Declining…": "Rechazando…",
+    "Disabled by your organization": "Deshabilitado por tu organización",
+    "Extension (Cider, remote agents)": "Extensión (Cider, agentes remotos)",
+    "Extension (remote agents)": "Extensión (agentes remotos)",
+    "Extension (remote agents, enterprise)": "Extensión (agentes remotos, empresarial)",
+    "Failed to archive project": "Error al archivar el proyecto",
+    "Failed to archive workspace": "Error al archivar el espacio de trabajo",
+    "Failed to reorder queued messages": "Error al reordenar los mensajes en cola",
+    "Installed plugins sync across your desktop and remote sessions.": "Los complementos instalados se sincronizan entre tus sesiones de escritorio y remotas.",
+    "Joining…": "Uniéndose…",
+    "Line": "Línea",
+    "Link copied": "Enlace copiado",
+    "Local Chrome": "Chrome local",
+    "Move Conversation": "Mover conversación",
+    "Mute Tab": "Silenciar pestaña",
+    "Mute tab": "Silenciar pestaña",
+    "No active browser session": "No hay ninguna sesión activa del navegador",
+    "No microphone was found. Connect or enable an audio input device and try again.": "No se encontró ningún micrófono. Conecta o habilita un dispositivo de entrada de audio e inténtalo de nuevo.",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "La política de tu organización no habilita ningún modelo. Ponte en contacto con tu administrador para permitir modelos.",
+    "Opens the New Conversation screen for this project": "Abre la pantalla de Nueva conversación para este proyecto",
+    "Opens the New Conversation screen for this workspace": "Abre la pantalla de Nueva conversación para este espacio de trabajo",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "Se denegó el permiso. Permite el acceso al micrófono en la configuración de tu navegador o sistema e inténtalo de nuevo.",
+    "Project archived": "Proyecto archivado",
+    "Remove this conversation from its project?": "¿Quitar esta conversación de su proyecto?",
+    "Remove this conversation from its workspace?": "¿Quitar esta conversación de su espacio de trabajo?",
+    "Rewind": "Retroceder",
+    "Shared team agent": "Agente compartido del equipo",
+    "Signed in to Gemini Enterprise": "Sesión iniciada en Gemini Enterprise",
+    "Signed in with Google": "Sesión iniciada con Google",
+    "Turn": "Turno",
+    "Unable to verify organization policy": "No se pudo verificar la política de la organización",
+    "Unmute Tab": "Activar sonido de la pestaña",
+    "Unmute tab": "Activar sonido de la pestaña",
+    "Voice dictation failed. Please try again.": "Error en el dictado por voz. Inténtalo de nuevo.",
+    "Watch live": "Ver en vivo",
+    "Web (desktop, remote agents, enterprise)": "Web (escritorio, agentes remotos, empresarial)",
+    "Web (desktop, remote agents, enterprise, PWA)": "Web (escritorio, agentes remotos, empresarial, PWA)",
+    "Web (mobile, remote agents, enterprise)": "Web (móvil, agentes remotos, empresarial)",
+    "Web (mobile, remote agents, enterprise, PWA)": "Web (móvil, agentes remotos, empresarial, PWA)",
+    "Workspace archived": "Espacio de trabajo archivado",
+    "You can close this tab and return to your IDE.": "Puedes cerrar esta pestaña y volver a tu IDE."
   },
   "menu": {
     "About Antigravity": "Acerca de Antigravity",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "Abrir siempre los enlaces de $1 sin preguntar"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "Cambiar de entorno ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "Acceso a aplicaciones del flujo de trabajo ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "Confirmación del flujo de trabajo ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "Desacoplado en $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "Invitado por @$1"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "La carpeta de instalación \"$1\" ya está en uso"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "La carpeta \"$1\" no existe. ¿Quieres crearla?"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "La carpeta \"$1\" no es un nombre de carpeta válido."
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "Buscar \"$1\" en Google"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "Retroceder a antes de $1"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "En ejecución durante $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "Enviado (push) a $1."
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "Se publicó $1 en origin."
     ]
   ],
   "units": {

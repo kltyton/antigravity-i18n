@@ -4778,7 +4778,59 @@
     "party popper": "파티 폭죽",
     "thinking face": "생각하는 얼굴",
     "thumbs down": "엄지 아래로",
-    "thumbs up": "엄지 위로"
+    "thumbs up": "엄지 위로",
+    "ABFS Workspace (Beta)": "ABFS 워크스페이스 (Beta)",
+    "About thinking effort": "사고 강도 정보",
+    "Accept an invitation to add the project to your sidebar.": "초대를 수락하여 사이드바에 프로젝트를 추가하세요.",
+    "Admin": "관리자",
+    "Banked resets vault": "적립된 초기화 보관함",
+    "Browser is disabled by administrator": "관리자에 의해 브라우저가 비활성화되었습니다",
+    "Browser is working": "브라우저가 작업 중입니다",
+    "Choose model": "모델 선택",
+    "Close project invitations popover": "프로젝트 초대 팝오버 닫기",
+    "Conversation Link": "대화 링크",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "마이크에 액세스할 수 없습니다. 다른 앱이 마이크를 사용하고 있지 않은지 확인한 후 다시 시도해 주세요.",
+    "Declining…": "거절 중…",
+    "Disabled by your organization": "조직에 의해 비활성화됨",
+    "Extension (Cider, remote agents)": "확장 프로그램(Cider, 원격 에이전트)",
+    "Extension (remote agents)": "확장 프로그램(원격 에이전트)",
+    "Extension (remote agents, enterprise)": "확장 프로그램(원격 에이전트, 엔터프라이즈)",
+    "Failed to archive project": "프로젝트를 보관하지 못했습니다",
+    "Failed to archive workspace": "워크스페이스를 보관하지 못했습니다",
+    "Failed to reorder queued messages": "대기열 메시지 순서를 변경하지 못했습니다",
+    "Installed plugins sync across your desktop and remote sessions.": "설치된 플러그인은 데스크톱 및 원격 세션 간에 동기화됩니다.",
+    "Joining…": "참여 중…",
+    "Line": "줄",
+    "Link copied": "링크가 복사되었습니다",
+    "Local Chrome": "로컬 Chrome",
+    "Move Conversation": "대화 이동",
+    "Mute Tab": "탭 음소거",
+    "Mute tab": "탭 음소거",
+    "No active browser session": "활성 브라우저 세션 없음",
+    "No microphone was found. Connect or enable an audio input device and try again.": "마이크를 찾을 수 없습니다. 오디오 입력 장치를 연결하거나 활성화한 후 다시 시도해 주세요.",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "조직 정책에서 활성화된 모델이 없습니다. 관리자에게 문의하여 모델을 허용하세요.",
+    "Opens the New Conversation screen for this project": "이 프로젝트의 새 대화 화면을 엽니다",
+    "Opens the New Conversation screen for this workspace": "이 워크스페이스의 새 대화 화면을 엽니다",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "권한이 거부되었습니다. 브라우저 또는 시스템 설정에서 마이크 액세스를 허용한 후 다시 시도해 주세요.",
+    "Project archived": "프로젝트 보관됨",
+    "Remove this conversation from its project?": "이 대화를 프로젝트에서 제거할까요?",
+    "Remove this conversation from its workspace?": "이 대화를 워크스페이스에서 제거할까요?",
+    "Rewind": "되돌리기",
+    "Shared team agent": "공유 팀 에이전트",
+    "Signed in to Gemini Enterprise": "Gemini Enterprise에 로그인됨",
+    "Signed in with Google": "Google 계정으로 로그인됨",
+    "Turn": "턴",
+    "Unable to verify organization policy": "조직 정책을 확인할 수 없습니다",
+    "Unmute Tab": "탭 음소거 해제",
+    "Unmute tab": "탭 음소거 해제",
+    "Voice dictation failed. Please try again.": "음성 받아쓰기에 실패했습니다. 다시 시도해 주세요.",
+    "Watch live": "실시간 보기",
+    "Web (desktop, remote agents, enterprise)": "웹(데스크톱, 원격 에이전트, 엔터프라이즈)",
+    "Web (desktop, remote agents, enterprise, PWA)": "웹(데스크톱, 원격 에이전트, 엔터프라이즈, PWA)",
+    "Web (mobile, remote agents, enterprise)": "웹(모바일, 원격 에이전트, 엔터프라이즈)",
+    "Web (mobile, remote agents, enterprise, PWA)": "웹(모바일, 원격 에이전트, 엔터프라이즈, PWA)",
+    "Workspace archived": "워크스페이스 보관됨",
+    "You can close this tab and return to your IDE.": "이 탭을 닫고 IDE로 돌아가셔도 됩니다."
   },
   "menu": {
     "About Antigravity": "Antigravity 정보",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "항상 확인 없이 $1 링크 열기"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "환경 전환 ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "워크플로 앱 액세스 ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "워크플로 확인 ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "$1에서 분리됨"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "@$1님이 초대함"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "설치 폴더 \"$1\"이(가) 이미 사용 중입니다"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "\"$1\" 폴더가 존재하지 않습니다. 새로 만들까요?"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "\"$1\"은(는) 유효한 폴더 이름이 아닙니다."
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "Google에서 \"$1\" 검색"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "$1 이전으로 되돌리기"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "$1 동안 실행 중"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "$1에 푸시되었습니다."
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "$1을(를) origin에 게시했습니다."
     ]
   ],
   "units": {

@@ -4778,7 +4778,59 @@
     "party popper": "lança-confetes",
     "thinking face": "rosto pensativo",
     "thumbs down": "polegar para baixo",
-    "thumbs up": "polegar para cima"
+    "thumbs up": "polegar para cima",
+    "ABFS Workspace (Beta)": "Área de trabalho ABFS (Beta)",
+    "About thinking effort": "Sobre o esforço de pensamento",
+    "Accept an invitation to add the project to your sidebar.": "Aceite um convite para adicionar o projeto à sua barra lateral.",
+    "Admin": "Administrador",
+    "Banked resets vault": "Cofre de redefinições acumuladas",
+    "Browser is disabled by administrator": "O navegador foi desativado pelo administrador",
+    "Browser is working": "O navegador está trabalhando",
+    "Choose model": "Escolher modelo",
+    "Close project invitations popover": "Fechar janela de convites do projeto",
+    "Conversation Link": "Link da conversa",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "Não foi possível acessar seu microfone. Verifique se nenhum outro aplicativo o está usando e tente novamente.",
+    "Declining…": "Recusando...",
+    "Disabled by your organization": "Desativado pela sua organização",
+    "Extension (Cider, remote agents)": "Extensão (Cider, agentes remotos)",
+    "Extension (remote agents)": "Extensão (agentes remotos)",
+    "Extension (remote agents, enterprise)": "Extensão (agentes remotos, enterprise)",
+    "Failed to archive project": "Falha ao arquivar projeto",
+    "Failed to archive workspace": "Falha ao arquivar área de trabalho",
+    "Failed to reorder queued messages": "Falha ao reordenar mensagens na fila",
+    "Installed plugins sync across your desktop and remote sessions.": "Os plugins instalados são sincronizados entre suas sessões no desktop e remotas.",
+    "Joining…": "Entrando...",
+    "Line": "Linha",
+    "Link copied": "Link copiado",
+    "Local Chrome": "Chrome local",
+    "Move Conversation": "Mover conversa",
+    "Mute Tab": "Silenciar guia",
+    "Mute tab": "Silenciar guia",
+    "No active browser session": "Nenhuma sessão de navegador ativa",
+    "No microphone was found. Connect or enable an audio input device and try again.": "Nenhum microfone foi encontrado. Conecte ou ative um dispositivo de entrada de áudio e tente novamente.",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "Nenhum modelo está ativado pela política da sua organização. Entre em contato com seu administrador para permitir modelos.",
+    "Opens the New Conversation screen for this project": "Abre a tela Nova conversa para este projeto",
+    "Opens the New Conversation screen for this workspace": "Abre a tela Nova conversa para esta área de trabalho",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "A permissão foi negada. Permita o acesso ao microfone nas configurações do navegador ou do sistema e tente novamente.",
+    "Project archived": "Projeto arquivado",
+    "Remove this conversation from its project?": "Remover esta conversa do projeto?",
+    "Remove this conversation from its workspace?": "Remover esta conversa da área de trabalho?",
+    "Rewind": "Retroceder",
+    "Shared team agent": "Agente compartilhado da equipe",
+    "Signed in to Gemini Enterprise": "Conectado ao Gemini Enterprise",
+    "Signed in with Google": "Conectado com o Google",
+    "Turn": "Turno",
+    "Unable to verify organization policy": "Não foi possível verificar a política da organização",
+    "Unmute Tab": "Ativar som da guia",
+    "Unmute tab": "Ativar som da guia",
+    "Voice dictation failed. Please try again.": "Falha no ditado por voz. Tente novamente.",
+    "Watch live": "Assistir ao vivo",
+    "Web (desktop, remote agents, enterprise)": "Web (desktop, agentes remotos, enterprise)",
+    "Web (desktop, remote agents, enterprise, PWA)": "Web (desktop, agentes remotos, enterprise, PWA)",
+    "Web (mobile, remote agents, enterprise)": "Web (dispositivo móvel, agentes remotos, enterprise)",
+    "Web (mobile, remote agents, enterprise, PWA)": "Web (dispositivo móvel, agentes remotos, enterprise, PWA)",
+    "Workspace archived": "Área de trabalho arquivada",
+    "You can close this tab and return to your IDE.": "Você pode fechar esta guia e voltar ao seu IDE."
   },
   "menu": {
     "About Antigravity": "Sobre o Antigravity",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "Sempre abrir links de $1 sem perguntar"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "Alternar ambiente ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "Acesso a aplicativos do fluxo de trabalho ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "Confirmação do fluxo de trabalho ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "HEAD desanexado em $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "Convidado por @$1"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "A pasta de instalação \"$1\" já está em uso"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "A pasta \"$1\" não existe. Deseja criá-la?"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "A pasta \"$1\" não é um nome de pasta válido."
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "Pesquisar \"$1\" no Google"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "Retroceder para antes de $1"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "Em execução há $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "Enviado por push para $1."
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "$1 publicado em origin."
     ]
   ],
   "units": {

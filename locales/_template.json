@@ -4778,7 +4778,59 @@
     "party popper": "",
     "thinking face": "",
     "thumbs down": "",
-    "thumbs up": ""
+    "thumbs up": "",
+    "ABFS Workspace (Beta)": "",
+    "About thinking effort": "",
+    "Accept an invitation to add the project to your sidebar.": "",
+    "Admin": "",
+    "Banked resets vault": "",
+    "Browser is disabled by administrator": "",
+    "Browser is working": "",
+    "Choose model": "",
+    "Close project invitations popover": "",
+    "Conversation Link": "",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "",
+    "Declining…": "",
+    "Disabled by your organization": "",
+    "Extension (Cider, remote agents)": "",
+    "Extension (remote agents)": "",
+    "Extension (remote agents, enterprise)": "",
+    "Failed to archive project": "",
+    "Failed to archive workspace": "",
+    "Failed to reorder queued messages": "",
+    "Installed plugins sync across your desktop and remote sessions.": "",
+    "Joining…": "",
+    "Line": "",
+    "Link copied": "",
+    "Local Chrome": "",
+    "Move Conversation": "",
+    "Mute Tab": "",
+    "Mute tab": "",
+    "No active browser session": "",
+    "No microphone was found. Connect or enable an audio input device and try again.": "",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "",
+    "Opens the New Conversation screen for this project": "",
+    "Opens the New Conversation screen for this workspace": "",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "",
+    "Project archived": "",
+    "Remove this conversation from its project?": "",
+    "Remove this conversation from its workspace?": "",
+    "Rewind": "",
+    "Shared team agent": "",
+    "Signed in to Gemini Enterprise": "",
+    "Signed in with Google": "",
+    "Turn": "",
+    "Unable to verify organization policy": "",
+    "Unmute Tab": "",
+    "Unmute tab": "",
+    "Voice dictation failed. Please try again.": "",
+    "Watch live": "",
+    "Web (desktop, remote agents, enterprise)": "",
+    "Web (desktop, remote agents, enterprise, PWA)": "",
+    "Web (mobile, remote agents, enterprise)": "",
+    "Web (mobile, remote agents, enterprise, PWA)": "",
+    "Workspace archived": "",
+    "You can close this tab and return to your IDE.": ""
   },
   "menu": {
     "About Antigravity": "About Antigravity",
@@ -5438,6 +5490,71 @@
     ],
     [
       "^Always open (.+?) links without asking$",
+      "i",
+      ""
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      ""
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      ""
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      ""
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      ""
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      ""
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      ""
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      ""
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      ""
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      ""
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      ""
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      ""
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      ""
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
       "i",
       ""
     ]

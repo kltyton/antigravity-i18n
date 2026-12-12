@@ -4778,7 +4778,59 @@
     "party popper": "クラッカー",
     "thinking face": "考える顔",
     "thumbs down": "サムズダウン",
-    "thumbs up": "サムズアップ"
+    "thumbs up": "サムズアップ",
+    "ABFS Workspace (Beta)": "ABFS ワークスペース (Beta)",
+    "About thinking effort": "思考の深さについて",
+    "Accept an invitation to add the project to your sidebar.": "招待を承認すると、このプロジェクトがサイドバーに追加されます。",
+    "Admin": "管理者",
+    "Banked resets vault": "保有リセット保管庫",
+    "Browser is disabled by administrator": "ブラウザは管理者によって無効化されています",
+    "Browser is working": "ブラウザが動作中",
+    "Choose model": "モデルを選択",
+    "Close project invitations popover": "プロジェクト招待のポップオーバーを閉じる",
+    "Conversation Link": "会話リンク",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "マイクにアクセスできませんでした。他のアプリが使用していないことを確認して、もう一度お試しください。",
+    "Declining…": "辞退中…",
+    "Disabled by your organization": "組織によって無効化されています",
+    "Extension (Cider, remote agents)": "拡張機能 (Cider、リモートエージェント)",
+    "Extension (remote agents)": "拡張機能 (リモートエージェント)",
+    "Extension (remote agents, enterprise)": "拡張機能 (リモートエージェント、Enterprise)",
+    "Failed to archive project": "プロジェクトのアーカイブに失敗しました",
+    "Failed to archive workspace": "ワークスペースのアーカイブに失敗しました",
+    "Failed to reorder queued messages": "キュー内のメッセージの並べ替えに失敗しました",
+    "Installed plugins sync across your desktop and remote sessions.": "インストール済みのプラグインは、デスクトップセッションとリモートセッション間で同期されます。",
+    "Joining…": "参加中…",
+    "Line": "行",
+    "Link copied": "リンクをコピーしました",
+    "Local Chrome": "ローカル Chrome",
+    "Move Conversation": "会話を移動",
+    "Mute Tab": "タブをミュート",
+    "Mute tab": "タブをミュート",
+    "No active browser session": "アクティブなブラウザセッションはありません",
+    "No microphone was found. Connect or enable an audio input device and try again.": "マイクが見つかりませんでした。音声入力デバイスを接続または有効にして、もう一度お試しください。",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "組織のポリシーにより有効なモデルがありません。モデルを許可するには管理者にお問い合わせください。",
+    "Opens the New Conversation screen for this project": "このプロジェクトの「新しい会話」画面を開きます",
+    "Opens the New Conversation screen for this workspace": "このワークスペースの「新しい会話」画面を開きます",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "アクセス権が拒否されました。ブラウザまたはシステム設定でマイクへのアクセスを許可して、もう一度お試しください。",
+    "Project archived": "プロジェクトをアーカイブしました",
+    "Remove this conversation from its project?": "この会話をプロジェクトから削除しますか？",
+    "Remove this conversation from its workspace?": "この会話をワークスペースから削除しますか？",
+    "Rewind": "巻き戻し",
+    "Shared team agent": "共有チームエージェント",
+    "Signed in to Gemini Enterprise": "Gemini Enterprise にログイン済み",
+    "Signed in with Google": "Google でログイン済み",
+    "Turn": "ターン",
+    "Unable to verify organization policy": "組織ポリシーを確認できません",
+    "Unmute Tab": "タブのミュートを解除",
+    "Unmute tab": "タブのミュートを解除",
+    "Voice dictation failed. Please try again.": "音声入力に失敗しました。もう一度お試しください。",
+    "Watch live": "ライブで見る",
+    "Web (desktop, remote agents, enterprise)": "Web (デスクトップ、リモートエージェント、Enterprise)",
+    "Web (desktop, remote agents, enterprise, PWA)": "Web (デスクトップ、リモートエージェント、Enterprise、PWA)",
+    "Web (mobile, remote agents, enterprise)": "Web (モバイル、リモートエージェント、Enterprise)",
+    "Web (mobile, remote agents, enterprise, PWA)": "Web (モバイル、リモートエージェント、Enterprise、PWA)",
+    "Workspace archived": "ワークスペースをアーカイブしました",
+    "You can close this tab and return to your IDE.": "このタブを閉じて IDE に戻ることができます。"
   },
   "menu": {
     "About Antigravity": "Antigravity について",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "確認せずに常に $1 リンクを開く"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "環境を切り替え ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "ワークフローのアプリ権限 ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "ワークフロー操作の確認 ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "デタッチ状態: $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "@$1 からの招待"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "インストールフォルダ「$1」はすでに使用されています"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "フォルダ「$1」が存在しません。作成しますか？"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "フォルダ「$1」は有効なフォルダ名ではありません。"
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "Google で「$1」を検索"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "$1 の前に巻き戻す"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "実行時間: $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "$1 にプッシュしました。"
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "$1 を origin に公開しました。"
     ]
   ],
   "units": {

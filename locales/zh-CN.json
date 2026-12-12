@@ -4778,7 +4778,59 @@
     "party popper": "庆祝礼花",
     "thinking face": "思考表情",
     "thumbs down": "踩",
-    "thumbs up": "赞"
+    "thumbs up": "赞",
+    "ABFS Workspace (Beta)": "ABFS 工作区 (Beta)",
+    "About thinking effort": "关于思考力度",
+    "Accept an invitation to add the project to your sidebar.": "接受邀请以将该项添加到您的侧边栏。",
+    "Admin": "管理员",
+    "Banked resets vault": "已存重置次数库",
+    "Browser is disabled by administrator": "浏览器已被管理员禁用",
+    "Browser is working": "浏览器正在运行",
+    "Choose model": "选择模型",
+    "Close project invitations popover": "关闭项目邀请弹窗",
+    "Conversation Link": "对话链接",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "无法访问您的麦克风。请确保没有其他应用正在使用它，然后重试。",
+    "Declining…": "正在拒绝…",
+    "Disabled by your organization": "已被您的组织禁用",
+    "Extension (Cider, remote agents)": "扩展（Cider，远程智能体）",
+    "Extension (remote agents)": "扩展（远程智能体）",
+    "Extension (remote agents, enterprise)": "扩展（远程智能体，企业版）",
+    "Failed to archive project": "归档项目失败",
+    "Failed to archive workspace": "归档工作区失败",
+    "Failed to reorder queued messages": "重新排序队列消息失败",
+    "Installed plugins sync across your desktop and remote sessions.": "已安装的插件会在您的桌面和远程会话之间同步。",
+    "Joining…": "正在加入…",
+    "Line": "行",
+    "Link copied": "链接已复制",
+    "Local Chrome": "本地 Chrome",
+    "Move Conversation": "移动对话",
+    "Mute Tab": "静音标签页",
+    "Mute tab": "静音标签页",
+    "No active browser session": "无活动浏览器会话",
+    "No microphone was found. Connect or enable an audio input device and try again.": "未找到麦克风。请连接或启用音频输入设备，然后重试。",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "您的组织策略未启用任何模型。请联系管理员以允许使用模型。",
+    "Opens the New Conversation screen for this project": "为此项目打开“新建对话”界面",
+    "Opens the New Conversation screen for this workspace": "为此工作区打开“新建对话”界面",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "权限被拒绝。请在浏览器或系统设置中允许访问麦克风，然后重试。",
+    "Project archived": "项目已归档",
+    "Remove this conversation from its project?": "要从此项目中移除此对话吗？",
+    "Remove this conversation from its workspace?": "要从此工作区中移除此对话吗？",
+    "Rewind": "回退",
+    "Shared team agent": "共享团队智能体",
+    "Signed in to Gemini Enterprise": "已登录 Gemini Enterprise",
+    "Signed in with Google": "已通过 Google 登录",
+    "Turn": "轮次",
+    "Unable to verify organization policy": "无法验证组织策略",
+    "Unmute Tab": "取消标签页静音",
+    "Unmute tab": "取消标签页静音",
+    "Voice dictation failed. Please try again.": "语音听写失败，请重试。",
+    "Watch live": "实时查看",
+    "Web (desktop, remote agents, enterprise)": "网页版（桌面端，远程智能体，企业版）",
+    "Web (desktop, remote agents, enterprise, PWA)": "网页版（桌面端，远程智能体，企业版，PWA）",
+    "Web (mobile, remote agents, enterprise)": "网页版（移动端，远程智能体，企业版）",
+    "Web (mobile, remote agents, enterprise, PWA)": "网页版（移动端，远程智能体，企业版，PWA）",
+    "Workspace archived": "工作区已归档",
+    "You can close this tab and return to your IDE.": "您可以关闭此标签页并返回您的 IDE。"
   },
   "menu": {
     "About Antigravity": "关于 Antigravity",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "始终直接打开 $1 链接，不再询问"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "切换环境 ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "工作流应用权限 ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "工作流操作确认 ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "分离头指针位于 $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "由 @$1 邀请"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "安装文件夹“$1”已被占用"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "文件夹“$1”不存在，是否创建？"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "文件夹“$1”不是有效的文件夹名称。"
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "在 Google 中搜索“$1”"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "回退到 $1 之前"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "已运行 $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "已推送至 $1。"
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "已将 $1 发布至 origin。"
     ]
   ],
   "units": {

@@ -4778,7 +4778,59 @@
     "party popper": "派對拉炮",
     "thinking face": "思考臉",
     "thumbs down": "倒讚",
-    "thumbs up": "按讚"
+    "thumbs up": "按讚",
+    "ABFS Workspace (Beta)": "ABFS 工作區 (Beta)",
+    "About thinking effort": "關於思考深度",
+    "Accept an invitation to add the project to your sidebar.": "接受邀請以將此專案新增至您的側邊欄。",
+    "Admin": "管理員",
+    "Banked resets vault": "預存重設次數庫",
+    "Browser is disabled by administrator": "瀏覽器已遭管理員停用",
+    "Browser is working": "瀏覽器正在運作中",
+    "Choose model": "選擇模型",
+    "Close project invitations popover": "關閉專案邀請彈出視窗",
+    "Conversation Link": "對話連結",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "無法存取您的麥克風。請確認沒有其他應用程式正在使用麥克風，然後再試一次。",
+    "Declining…": "正在拒絕…",
+    "Disabled by your organization": "已由您的組織停用",
+    "Extension (Cider, remote agents)": "擴充功能（Cider，遠端智慧體）",
+    "Extension (remote agents)": "擴充功能（遠端智慧體）",
+    "Extension (remote agents, enterprise)": "擴充功能（遠端智慧體，企業版）",
+    "Failed to archive project": "封存專案失敗",
+    "Failed to archive workspace": "封存工作區失敗",
+    "Failed to reorder queued messages": "重新排序佇列中的訊息失敗",
+    "Installed plugins sync across your desktop and remote sessions.": "已安裝的外掛程式會在您的桌面與遠端工作階段之間同步。",
+    "Joining…": "正在加入…",
+    "Line": "行",
+    "Link copied": "已複製連結",
+    "Local Chrome": "本機 Chrome",
+    "Move Conversation": "移動對話",
+    "Mute Tab": "將分頁靜音",
+    "Mute tab": "將分頁靜音",
+    "No active browser session": "沒有使用中的瀏覽器工作階段",
+    "No microphone was found. Connect or enable an audio input device and try again.": "找不到麥克風。請連接或啟用音訊輸入裝置，然後再試一次。",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "您的組織原則未啟用任何模型。請聯絡管理員以允許使用模型。",
+    "Opens the New Conversation screen for this project": "開啟此專案的「新對話」畫面",
+    "Opens the New Conversation screen for this workspace": "開啟此工作區的「新對話」畫面",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "權限遭到拒絕。請在瀏覽器或系統設定中允許麥克風存取權限，然後再試一次。",
+    "Project archived": "專案已封存",
+    "Remove this conversation from its project?": "要從其專案中移除此對話嗎？",
+    "Remove this conversation from its workspace?": "要從其工作區中移除此對話嗎？",
+    "Rewind": "回溯",
+    "Shared team agent": "共用團隊智慧體",
+    "Signed in to Gemini Enterprise": "已登入 Gemini Enterprise",
+    "Signed in with Google": "已使用 Google 帳戶登入",
+    "Turn": "回合",
+    "Unable to verify organization policy": "無法驗證組織原則",
+    "Unmute Tab": "取消分頁靜音",
+    "Unmute tab": "取消分頁靜音",
+    "Voice dictation failed. Please try again.": "語音聽寫失敗，請再試一次。",
+    "Watch live": "即時觀看",
+    "Web (desktop, remote agents, enterprise)": "網頁版（桌面，遠端智慧體，企業版）",
+    "Web (desktop, remote agents, enterprise, PWA)": "網頁版（桌面，遠端智慧體，企業版，PWA）",
+    "Web (mobile, remote agents, enterprise)": "網頁版（行動裝置，遠端智慧體，企業版）",
+    "Web (mobile, remote agents, enterprise, PWA)": "網頁版（行動裝置，遠端智慧體，企業版，PWA）",
+    "Workspace archived": "工作區已封存",
+    "You can close this tab and return to your IDE.": "您可以關閉此分頁並返回您的 IDE。"
   },
   "menu": {
     "About Antigravity": "關於 Antigravity",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "一律直接開啟 $1 連結，不再詢問"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "切換環境 ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "工作流程應用程式權限 ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "工作流程操作確認 ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "已分離的 HEAD 位於 $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "由 @$1 邀請"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "安裝資料夾「$1」已在使用中"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "資料夾「$1」不存在，要建立嗎？"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "資料夾「$1」不是有效的資料夾名稱。"
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "透過 Google 搜尋「$1」"
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "回溯至 $1 之前"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "已執行 $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "已推送至 $1。"
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "已將 $1 發佈至 origin。"
     ]
   ],
   "units": {

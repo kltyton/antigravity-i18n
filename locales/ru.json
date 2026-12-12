@@ -4778,7 +4778,59 @@
     "party popper": "хлопушка",
     "thinking face": "задумчивый смайлик",
     "thumbs down": "палец вниз",
-    "thumbs up": "палец вверх"
+    "thumbs up": "палец вверх",
+    "ABFS Workspace (Beta)": "Рабочая область ABFS (Beta)",
+    "About thinking effort": "О глубине размышлений",
+    "Accept an invitation to add the project to your sidebar.": "Примите приглашение, чтобы добавить проект на боковую панель.",
+    "Admin": "Администратор",
+    "Banked resets vault": "Хранилище накопленных сбросов",
+    "Browser is disabled by administrator": "Браузер отключен администратором",
+    "Browser is working": "Браузер работает",
+    "Choose model": "Выберите модель",
+    "Close project invitations popover": "Закрыть окно приглашений в проект",
+    "Conversation Link": "Ссылка на диалог",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "Не удалось получить доступ к микрофону. Убедитесь, что его не использует другое приложение, и повторите попытку.",
+    "Declining…": "Отклонение…",
+    "Disabled by your organization": "Отключено вашей организацией",
+    "Extension (Cider, remote agents)": "Расширение (Cider, удаленные агенты)",
+    "Extension (remote agents)": "Расширение (удаленные агенты)",
+    "Extension (remote agents, enterprise)": "Расширение (удаленные агенты, корпоративный)",
+    "Failed to archive project": "Не удалось архивировать проект",
+    "Failed to archive workspace": "Не удалось архивировать рабочую область",
+    "Failed to reorder queued messages": "Не удалось изменить порядок сообщений в очереди",
+    "Installed plugins sync across your desktop and remote sessions.": "Установленные плагины синхронизируются между настольными и удаленными сеансами.",
+    "Joining…": "Присоединение…",
+    "Line": "Строка",
+    "Link copied": "Ссылка скопирована",
+    "Local Chrome": "Локальный Chrome",
+    "Move Conversation": "Переместить диалог",
+    "Mute Tab": "Отключить звук на вкладке",
+    "Mute tab": "Отключить звук на вкладке",
+    "No active browser session": "Нет активного сеанса браузера",
+    "No microphone was found. Connect or enable an audio input device and try again.": "Микрофон не найден. Подключите или включите устройство ввода звука и повторите попытку.",
+    "No models are enabled by your organization policy. Contact your administrator to allow models.": "Политикой вашей организации не разрешена ни одна модель. Обратитесь к администратору для включения моделей.",
+    "Opens the New Conversation screen for this project": "Открывает экран нового диалога для этого проекта",
+    "Opens the New Conversation screen for this workspace": "Открывает экран нового диалога для этой рабочей области",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "В доступе отказано. Разрешите доступ к микрофону в настройках браузера или системы и повторите попытку.",
+    "Project archived": "Проект архивирован",
+    "Remove this conversation from its project?": "Удалить этот диалог из проекта?",
+    "Remove this conversation from its workspace?": "Удалить этот диалог из рабочей области?",
+    "Rewind": "Откатить",
+    "Shared team agent": "Общий командный агент",
+    "Signed in to Gemini Enterprise": "Выполнен вход в Gemini Enterprise",
+    "Signed in with Google": "Выполнен вход через Google",
+    "Turn": "Ход",
+    "Unable to verify organization policy": "Не удалось проверить политику организации",
+    "Unmute Tab": "Включить звук на вкладке",
+    "Unmute tab": "Включить звук на вкладке",
+    "Voice dictation failed. Please try again.": "Сбой голосовой диктовки. Повторите попытку.",
+    "Watch live": "Смотреть в реальном времени",
+    "Web (desktop, remote agents, enterprise)": "Веб (ПК, удаленные агенты, корпоративный)",
+    "Web (desktop, remote agents, enterprise, PWA)": "Веб (ПК, удаленные агенты, корпоративный, PWA)",
+    "Web (mobile, remote agents, enterprise)": "Веб (мобильное устройство, удаленные агенты, корпоративный)",
+    "Web (mobile, remote agents, enterprise, PWA)": "Веб (мобильное устройство, удаленные агенты, корпоративный, PWA)",
+    "Workspace archived": "Рабочая область архивирована",
+    "You can close this tab and return to your IDE.": "Можете закрыть эту вкладку и вернуться в IDE."
   },
   "menu": {
     "About Antigravity": "О программе Antigravity",
@@ -5475,6 +5527,71 @@
       "^Always open (.+?) links without asking$",
       "i",
       "Всегда открывать ссылки $1 без запроса"
+    ],
+    [
+      "^Switch environment \\((.+?)\\)$",
+      "i",
+      "Переключить среду ($1)"
+    ],
+    [
+      "^Workflow app access \\((.+?)\\)$",
+      "i",
+      "Доступ рабочего процесса к приложению ($1)"
+    ],
+    [
+      "^Workflow confirmation \\((.+?)\\)$",
+      "i",
+      "Подтверждение рабочего процесса ($1)"
+    ],
+    [
+      "^Detached at (.+)$",
+      "i",
+      "Отсоединенный HEAD на $1"
+    ],
+    [
+      "^Invited by @(.+)$",
+      "i",
+      "Приглашение от @$1"
+    ],
+    [
+      "^Install folder \"(.+?)\" is already in use$",
+      "i",
+      "Папка установки \"$1\" уже используется"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] does not exist\\. Would you like to create it\\?$",
+      "i",
+      "Папка \"$1\" не существует. Создать ее?"
+    ],
+    [
+      "^The folder [“\"](.+?)[”\"] isn[’']t a valid folder name\\.$",
+      "i",
+      "Папка \"$1\" имеет недопустимое имя."
+    ],
+    [
+      "^Search Google for \"(.+?)\"$",
+      "i",
+      "Искать в Google \"$1\""
+    ],
+    [
+      "^Rewind to before (.+)$",
+      "i",
+      "Откатить до состояния перед $1"
+    ],
+    [
+      "^Running for (.+)$",
+      "i",
+      "Выполняется: $1"
+    ],
+    [
+      "^Pushed to (.+?)\\.?$",
+      "i",
+      "Отправлено в $1."
+    ],
+    [
+      "^Published (.+?) to origin\\.?$",
+      "i",
+      "$1 опубликовано в origin."
     ]
   ],
   "units": {

@@ -3,7 +3,7 @@
 
 import unittest
 
-from ag_i18n.extractor import extract_ui_strings_from_js
+from ag_i18n.extractor import extract_ui_strings_from_i18n_messages, extract_ui_strings_from_js
 
 
 SAMPLE_MINIFIED_JS = r'''
@@ -53,6 +53,24 @@ class ExtractorTests(unittest.TestCase):
         self.assertIn("Quit", strings)
         self.assertIn("Confirm Quit", strings)
         self.assertIn("Are you sure you want to quit?", strings)
+
+    def test_extracts_static_strings_from_chrome_i18n_messages_json(self):
+        sample_json = r'''
+        {
+          "1005903332683275316": {"message": "Changes plugins can make without asking."},
+          "1006144710795670375": {"message": "Skill"},
+          "1005217357156409045": {
+            "message": "Could not import cookies for $HOST$.",
+            "placeholders": {"HOST": {"content": "$1"}}
+          },
+          "999": {"message": "https://example.com/docs"}
+        }
+        '''
+        strings = extract_ui_strings_from_i18n_messages(sample_json)
+        self.assertIn("Changes plugins can make without asking.", strings)
+        self.assertIn("Skill", strings)
+        self.assertNotIn("Could not import cookies for $HOST$.", strings)
+        self.assertNotIn("https://example.com/docs", strings)
 
 
 if __name__ == "__main__":

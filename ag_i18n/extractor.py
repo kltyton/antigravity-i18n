@@ -3,6 +3,7 @@
 
 import gzip
 import hashlib
+import json
 import re
 from pathlib import Path
 from typing import Iterable, List, Set, Tuple
@@ -396,6 +397,57 @@ def load_electron_dist_scripts(asar_path: Path) -> List[Tuple[str, str]]:
     return scripts
 
 
+def extract_ui_strings_from_i18n_messages(raw_json: str) -> Set[str]:
+    """Extract static natural-language UI strings from Antigravity >= 2.41 Chrome-i18n messages.json."""
+    try:
+        payload = json.loads(raw_json)
+    except Exception:
+        return set()
+    if not isinstance(payload, dict) or not payload:
+        return set()
+
+    ui_strings: Set[str] = set()
+    for entry in payload.values():
+        if not isinstance(entry, dict):
+            continue
+        msg = entry.get("message")
+        if not isinstance(msg, str):
+            continue
+        if "$" in msg and entry.get("placeholders"):
+            continue
+        cleaned = msg.strip()
+        if cleaned and looks_like_ui_text(cleaned):
+            ui_strings.add(cleaned)
+    return ui_strings
+
+
+def load_cached_i18n_messages(cache_dir: Path | None = None) -> List[Tuple[str, str]]:
+    """Read unique Chrome-i18n messages.json catalogs cached by Antigravity >= 2.41."""
+    target = cache_dir or get_browser_cache_dir()
+    if not target.is_dir():
+        return []
+    seen = set()
+    catalogs: List[Tuple[str, str]] = []
+    for entry in sorted(target.iterdir(), key=lambda p: p.stat().st_size if p.is_file() else 0, reverse=True):
+        if not entry.is_file() or not entry.name.startswith("f_") or entry.stat().st_size < 10000:
+            continue
+        raw = entry.read_bytes()
+        if raw[:2] == b"\x1f\x8b":
+            try:
+                raw = gzip.decompress(raw)
+            except Exception:
+                continue
+        head = raw[:64].lstrip()
+        if not head.startswith(b'{"') or b'"message"' not in raw[:2048]:
+            continue
+        digest = hashlib.md5(raw).hexdigest()
+        if digest in seen:
+            continue
+        seen.add(digest)
+        catalogs.append((entry.name, raw.decode("utf-8", errors="replace")))
+    return catalogs
+
+
 def extract_all_ui_strings(
     asar_path: Path | None = None,
     cache_dir: Path | None = None,
@@ -408,6 +460,9 @@ def extract_all_ui_strings(
         ui, menu = extract_ui_strings_from_js(code)
         all_ui.update(ui)
         all_menu.update(menu)
+
+    for _name, catalog_json in load_cached_i18n_messages(cache_dir):
+        all_ui.update(extract_ui_strings_from_i18n_messages(catalog_json))
 
     if asar_path and asar_path.is_file():
         for rel, code in load_electron_dist_scripts(asar_path):
